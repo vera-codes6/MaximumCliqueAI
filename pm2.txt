@@ -1,0 +1,1 @@
+pm2 start python3 --name miner-cliquai-1 -- -m CliqueAI.miner --wallet.name vincent1 --wallet.hotkey miner-1 --subtensor.network finney --netuid 83 --logging.info --logging.trace --axon.port 9001 --blacklist.force_validator_permit
